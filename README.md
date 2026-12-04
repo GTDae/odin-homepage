@@ -2,6 +2,8 @@
 
 The Homepage project from [The Odin Project](https://www.theodinproject.com/lessons/node-path-advanced-html-and-css-homepage), the final project of the Advanced HTML and CSS course. A responsive homepage built to a design given in three sizes: desktop, tablet and phone.
 
+![The homepage hero, with the name GTDae and an About me panel](docs/screenshot.jpg)
+
 **Live:** https://gtdae.github.io/odin-homepage/
 
 ## The three layouts
