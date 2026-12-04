@@ -304,6 +304,12 @@ a:hover .icon {
   .about .social {
     justify-content: flex-end;
   }
+
+  /* The design has two columns here. Left to auto-fit, 600px to 640px is one
+     column too narrow for two and 960px and up fits three. */
+  .projects {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* ---------- Desktop, 1000px and up ---------- */
