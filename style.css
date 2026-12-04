@@ -1,4 +1,254 @@
+/* GTHD colours. No Flare Amber.
+   This first part is the phone layout and has no media queries.
+   It is also the base that the two wider layouts adjust. */
+
+@font-face {
+  font-family: "Chakra Petch";
+  src: url("fonts/chakra-petch-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --ink: #060a0c;
+  --panel: #0d1517;
+  --slab: #103a2b;
+  --line: #1d2b2f;
+  --text: #d7e3e0;
+  --muted: #9ab0aa;
+  --green: #3dff8f;
+  --shadow: 0 4px 14px rgb(0 0 0 / 0.55);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
 body {
-  background: #060a0c;
-  color: #d7e3e0;
+  background: var(--ink);
+  color: var(--text);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  line-height: 1.6;
+}
+
+/* Pictures shrink with their box and keep their shape. */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Chakra Petch", system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: 2.25rem;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+/* One centred column. Never wider than 68rem, never touching the screen edge. */
+.wrap {
+  width: min(100% - 2rem, 68rem);
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--green);
+  color: var(--ink);
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+.icon {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  fill: currentColor;
+}
+
+a:hover .icon {
+  fill: var(--green);
+}
+
+.social {
+  display: flex;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---------- Header ---------- */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  padding-block: 1.5rem 1rem;
+}
+
+/* The slanted slab behind the picture. A plain box with one corner cut off. */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 23rem;
+  background: var(--slab);
+  clip-path: polygon(0 0, 100% 0, 100% 62%, 0 100%);
+  z-index: -1;
+}
+
+.portrait {
+  position: relative;
+  box-shadow: var(--shadow);
+}
+
+.portrait img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+/* The name sits on top of the picture. */
+.portrait h1 {
+  position: absolute;
+  left: 1rem;
+  bottom: 0.75rem;
+  color: #fff;
+  font-size: clamp(2.75rem, 14vw, 4.5rem);
+  text-shadow: 0 2px 8px rgb(0 0 0 / 0.9);
+}
+
+.about {
+  padding: 2rem 0.5rem 0;
+}
+
+.about h2 {
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.about .social {
+  justify-content: center;
+  margin-top: 1.25rem;
+}
+
+/* ---------- My work ---------- */
+
+.work {
+  padding-block: 3.5rem 4rem;
+}
+
+.work h2 {
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+/* As many columns as fit, each at least 17.5rem. One on a phone, two on a
+   tablet, three on a desktop, with no media query. The min() lets a column
+   go narrower than 17.5rem on a very small screen. */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr));
+  gap: 2.5rem 2rem;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+/* Every screenshot fills the same 3 by 2 box, cropped from the top if needed. */
+.project img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: top;
+}
+
+.project-body {
+  padding: 1rem 1.25rem 2.5rem;
+}
+
+.project-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-head h3 {
+  margin-right: auto;
+  font-size: 1.25rem;
+}
+
+.project-head .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.project p {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* ---------- Contact ---------- */
+
+.contact {
+  padding-block: 3rem;
+  background: var(--slab);
+}
+
+/* Text and picture sit side by side when there is room and stack when there
+   is not. The picture takes two shares of the spare width, the text one. */
+.contact-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.contact-text {
+  flex: 1 1 16rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.contact-text h2 {
+  text-align: center;
+}
+
+.contact-text .social {
+  justify-content: center;
+}
+
+.contact-picture {
+  flex: 2 1 20rem;
+  min-width: 0;
+  box-shadow: var(--shadow);
 }
