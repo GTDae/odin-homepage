@@ -36,7 +36,7 @@ The slanted block of colour behind the header is a plain box with `clip-path: po
 
 - **Colours and fonts** are GTHD's, which the brief allows.
 - **No stock photos.** The header picture and the contact picture are SVGs drawn for this page.
-- **The project cards are real.** Six of my own projects, with screenshots of the live sites and working links.
+- **The project cards are real.** Fifteen of my own projects, newest first, with screenshots and working links. The nine added for the Getting Hired course include four back end projects that are not deployed yet, so those link to their code only.
 - **No phone number, email or street address.** This is a public page. Contact is through GitHub.
 - **One social link,** GitHub.
 

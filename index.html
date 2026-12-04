@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="GTDae's homepage. Projects built on The Odin Project's Full Stack JavaScript path." />
+    <meta name="description" content="GTDae's personal site. Full stack JavaScript projects: React front ends, and Express, Prisma and PostgreSQL back ends." />
     <title>GTDae | Homepage</title>
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -19,9 +19,10 @@
         <div class="about">
           <h2>About me</h2>
           <p>
-            I'm GT, from South Africa. I'm working through The Odin Project's Full Stack JavaScript
-            path, one small lettered commit at a time. Everything on this page was built along the
-            way, from a first recipe page in plain HTML to games with their rules proven by tests.
+            I'm GT, from South Africa. I worked through The Odin Project's Full Stack JavaScript
+            path, one small lettered commit at a time, from a first recipe page in plain HTML to a
+            social site with its own database. I like code that is tested, pages that work on a
+            phone and by keyboard, and READMEs that say what was not done.
           </p>
           <ul class="social">
             <li>
@@ -36,6 +37,173 @@
       <section class="work wrap" aria-labelledby="work-title">
         <h2 id="work-title">My work</h2>
         <div class="projects">
+          <article class="card project">
+            <img
+              src="images/odin-book-720.jpg"
+              srcset="images/odin-book-360.jpg 360w, images/odin-book-720.jpg 720w"
+              sizes="(min-width: 1000px) 340px, (min-width: 600px) 45vw, 92vw"
+              width="720"
+              height="480"
+              loading="lazy"
+              alt="A feed of posts in the Kuier social site, each with its author, likes and comments"
+            />
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Kuier</h3>
+                <a href="https://github.com/GTDae/odin-book" aria-label="Kuier, the code on GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z" /></svg></a>
+              </div>
+              <p>A small social site with follow requests, posts, likes, comments and a guest login. Express, Prisma and PostgreSQL, with 25 tests.</p>
+            </div>
+          </article>
+          <article class="card project">
+            <img
+              src="images/photo-tagging-app-720.jpg"
+              srcset="images/photo-tagging-app-360.jpg 360w, images/photo-tagging-app-720.jpg 720w"
+              sizes="(min-width: 1000px) 340px, (min-width: 600px) 45vw, 92vw"
+              width="720"
+              height="480"
+              loading="lazy"
+              alt="The Find Three game, a busy drawn market scene with three things to find"
+            />
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Find Three</h3>
+                <a href="https://github.com/GTDae/photo-tagging-app" aria-label="Find Three, the code on GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z" /></svg></a>
+              </div>
+              <p>Find three things in a busy picture. The server checks every guess and keeps the time, so the answers never reach the browser.</p>
+            </div>
+          </article>
+          <article class="card project">
+            <img
+              src="images/messaging-app-720.jpg"
+              srcset="images/messaging-app-360.jpg 360w, images/messaging-app-720.jpg 720w"
+              sizes="(min-width: 1000px) 340px, (min-width: 600px) 45vw, 92vw"
+              width="720"
+              height="480"
+              loading="lazy"
+              alt="A conversation between two people in the Stoep messaging app"
+            />
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Stoep</h3>
+                <a href="https://github.com/GTDae/messaging-app" aria-label="Stoep, the code on GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z" /></svg></a>
+              </div>
+              <p>One to one messages with profiles, read receipts and who is online. A REST API with JWT logins, and a page that polls it.</p>
+            </div>
+          </article>
+          <article class="card project">
+            <img
+              src="images/blog-api-720.jpg"
+              srcset="images/blog-api-360.jpg 360w, images/blog-api-720.jpg 720w"
+              sizes="(min-width: 1000px) 340px, (min-width: 600px) 45vw, 92vw"
+              width="720"
+              height="480"
+              loading="lazy"
+              alt="The reader site of the blog, listing one published post"
+            />
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Blog API</h3>
+                <a href="https://github.com/GTDae/blog-api" aria-label="Blog API, the code on GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z" /></svg></a>
+              </div>
+              <p>One REST API and two separate front ends: a site for readers and one for the author. Drafts stay hidden until published.</p>
+            </div>
+          </article>
+          <article class="card project">
+            <img
+              src="images/shopping-cart-720.jpg"
+              srcset="images/shopping-cart-360.jpg 360w, images/shopping-cart-720.jpg 720w"
+              sizes="(min-width: 1000px) 340px, (min-width: 600px) 45vw, 92vw"
+              width="720"
+              height="480"
+              loading="lazy"
+              alt="The Padstal shop home page with three featured products"
+            />
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Shopping Cart</h3>
+                <a href="https://github.com/GTDae/shopping-cart" aria-label="Shopping Cart, the code on GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z" /></svg></a>
+                <a href="https://gtdae.github.io/shopping-cart/" aria-label="Shopping Cart, the live site"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z" /></svg></a>
+              </div>
+              <p>A mock farm stall shop in React with client side routing, a cart that follows you between pages, and 46 tests.</p>
+            </div>
+          </article>
+          <article class="card project">
+            <img
+              src="images/battleship-720.jpg"
+              srcset="images/battleship-360.jpg 360w, images/battleship-720.jpg 720w"
+              sizes="(min-width: 1000px) 340px, (min-width: 600px) 45vw, 92vw"
+              width="720"
+              height="480"
+              loading="lazy"
+              alt="The Battleship game with the player's fleet placed on a grid"
+            />
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Battleship</h3>
+                <a href="https://github.com/GTDae/battleship" aria-label="Battleship, the code on GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z" /></svg></a>
+                <a href="https://gtdae.github.io/battleship/" aria-label="Battleship, the live site"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z" /></svg></a>
+              </div>
+              <p>Battleship against the computer, built test first. Every rule was proven by a test before any of it touched the page.</p>
+            </div>
+          </article>
+          <article class="card project">
+            <img
+              src="images/memory-card-720.jpg"
+              srcset="images/memory-card-360.jpg 360w, images/memory-card-720.jpg 720w"
+              sizes="(min-width: 1000px) 340px, (min-width: 600px) 45vw, 92vw"
+              width="720"
+              height="480"
+              loading="lazy"
+              alt="The Dog Memory game, a grid of twelve dog photos"
+            />
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Memory Card</h3>
+                <a href="https://github.com/GTDae/memory-card" aria-label="Memory Card, the code on GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z" /></svg></a>
+                <a href="https://gtdae.github.io/memory-card/" aria-label="Memory Card, the live site"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z" /></svg></a>
+              </div>
+              <p>Pick each dog once and never twice. A React game that fetches its pictures from an API and shuffles after every pick.</p>
+            </div>
+          </article>
+          <article class="card project">
+            <img
+              src="images/weather-app-720.jpg"
+              srcset="images/weather-app-360.jpg 360w, images/weather-app-720.jpg 720w"
+              sizes="(min-width: 1000px) 340px, (min-width: 600px) 45vw, 92vw"
+              width="720"
+              height="480"
+              loading="lazy"
+              alt="The Weather app showing Cape Town's weather and a five day forecast"
+            />
+            <div class="project-body">
+              <div class="project-head">
+                <h3>Weather App</h3>
+                <a href="https://github.com/GTDae/weather-app" aria-label="Weather App, the code on GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z" /></svg></a>
+                <a href="https://gtdae.github.io/weather-app/" aria-label="Weather App, the live site"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z" /></svg></a>
+              </div>
+              <p>Type a place and get its weather and a five day forecast, in Celsius or Fahrenheit. Built on promises and fetch.</p>
+            </div>
+          </article>
+          <article class="card project">
+            <img
+              src="images/cv-application-720.jpg"
+              srcset="images/cv-application-360.jpg 360w, images/cv-application-720.jpg 720w"
+              sizes="(min-width: 1000px) 340px, (min-width: 600px) 45vw, 92vw"
+              width="720"
+              height="480"
+              loading="lazy"
+              alt="The CV Builder with a sample CV filled in"
+            />
+            <div class="project-body">
+              <div class="project-head">
+                <h3>CV Application</h3>
+                <a href="https://github.com/GTDae/cv-application" aria-label="CV Application, the code on GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z" /></svg></a>
+                <a href="https://gtdae.github.io/cv-application/" aria-label="CV Application, the live site"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z" /></svg></a>
+              </div>
+              <p>A CV builder in React. Fill in the sections, edit them in place, and print the result.</p>
+            </div>
+          </article>
           <article class="card project">
             <img
               src="images/library-720.jpg"
