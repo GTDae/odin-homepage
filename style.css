@@ -305,3 +305,42 @@ a:hover .icon {
     justify-content: flex-end;
   }
 }
+
+/* ---------- Desktop, 1000px and up ---------- */
+
+@media (min-width: 62.5rem) {
+  .hero {
+    padding-block: 3rem 2rem;
+  }
+
+  .hero::before {
+    height: 34rem;
+  }
+
+  /* Picture on the left, card on the right, centred on each other. */
+  .hero-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 26rem) 1fr;
+    align-items: center;
+  }
+
+  .portrait {
+    z-index: 1;
+  }
+
+  .about {
+    padding: 2.5rem 2.5rem 2rem 1.75rem;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+  }
+
+  .about h2 {
+    text-align: left;
+  }
+
+  .about .social {
+    justify-content: flex-end;
+    margin-top: 2rem;
+  }
+}
