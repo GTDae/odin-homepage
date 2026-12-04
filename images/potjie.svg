@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-labelledby="t">
+  <title id="t">A three legged potjie pot over a fire</title>
+  <rect width="600" height="450" fill="#0d1517" />
+  <g stroke="#1d2b2f" stroke-width="1">
+    <path d="M0 90H600M0 180H600M0 270H600M0 360H600M120 0V450M240 0V450M360 0V450M480 0V450" />
+  </g>
+  <!-- Ground line. -->
+  <line x1="120" y1="400" x2="480" y2="400" stroke="#8aa39d" stroke-width="3" stroke-linecap="round" />
+  <!-- Fire, behind the pot. -->
+  <polygon points="240,398 262,346 280,380 300,326 320,380 340,342 362,398" fill="#3dff8f" />
+  <polygon points="270,398 286,368 300,386 314,364 332,398" fill="#060a0c" opacity="0.45" />
+  <!-- Three legs. -->
+  <g stroke="#8aa39d" stroke-width="14" stroke-linecap="round">
+    <line x1="232" y1="300" x2="204" y2="392" />
+    <line x1="368" y1="300" x2="396" y2="392" />
+    <line x1="300" y1="318" x2="300" y2="372" />
+  </g>
+  <!-- Belly, rim and lid. -->
+  <ellipse cx="300" cy="240" rx="118" ry="92" fill="#1d2b2f" stroke="#8aa39d" stroke-width="4" />
+  <rect x="196" y="150" width="208" height="20" rx="4" fill="#8aa39d" />
+  <ellipse cx="300" cy="148" rx="92" ry="26" fill="#1d2b2f" stroke="#8aa39d" stroke-width="4" />
+  <circle cx="300" cy="116" r="11" fill="#8aa39d" />
+  <!-- Handle ears. -->
+  <circle cx="186" cy="200" r="11" fill="none" stroke="#8aa39d" stroke-width="5" />
+  <circle cx="414" cy="200" r="11" fill="none" stroke="#8aa39d" stroke-width="5" />
+  <!-- Steam. -->
+  <g fill="none" stroke="#d7e3e0" stroke-width="4" stroke-linecap="round" opacity="0.6">
+    <path d="M270 88c-12-14 12-22 0-38" />
+    <path d="M300 78c-12-14 12-22 0-38" />
+    <path d="M330 88c-12-14 12-22 0-38" />
+  </g>
+</svg>

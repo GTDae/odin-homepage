@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-labelledby="t">
+  <title id="t">A terminal window showing a list of lettered git commits</title>
+  <rect width="400" height="500" fill="#0d1517" />
+  <!-- Faint grid, so the background is not flat. -->
+  <g stroke="#1d2b2f" stroke-width="1">
+    <path d="M0 100H400M0 200H400M0 300H400M0 400H400M100 0V500M200 0V500M300 0V500" />
+  </g>
+  <!-- The terminal window. -->
+  <rect x="36" y="56" width="328" height="300" fill="#060a0c" stroke="#3dff8f" stroke-width="2" />
+  <rect x="36" y="56" width="328" height="30" fill="#3dff8f" />
+  <circle cx="54" cy="71" r="5" fill="#060a0c" />
+  <circle cx="72" cy="71" r="5" fill="#060a0c" />
+  <circle cx="90" cy="71" r="5" fill="#060a0c" />
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#d7e3e0">
+    <text x="54" y="118"><tspan fill="#3dff8f">$</tspan> git log --oneline</text>
+    <text x="54" y="150"><tspan fill="#8aa39d">a1f3c2e</tspan> A: Set up</text>
+    <text x="54" y="178"><tspan fill="#8aa39d">7be02d4</tspan> B: Tests first</text>
+    <text x="54" y="206"><tspan fill="#8aa39d">c94a1f0</tspan> C: Make them pass</text>
+    <text x="54" y="234"><tspan fill="#8aa39d">2d7e6b9</tspan> D: The page</text>
+    <text x="54" y="262"><tspan fill="#8aa39d">f08c3a5</tspan> E: README</text>
+    <text x="54" y="302"><tspan fill="#3dff8f">$</tspan> git push</text>
+  </g>
+  <rect x="140" y="289" width="10" height="17" fill="#3dff8f" />
+</svg>
