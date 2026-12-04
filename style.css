@@ -252,3 +252,56 @@ a:hover .icon {
   min-width: 0;
   box-shadow: var(--shadow);
 }
+
+/* ---------- From 600px: headings line up on the left ---------- */
+
+@media (min-width: 37.5rem) {
+  .work h2,
+  .contact-text h2 {
+    text-align: left;
+  }
+
+  .contact-text .social {
+    justify-content: flex-start;
+  }
+}
+
+/* ---------- Tablet, 600px to 999px ---------- */
+
+/* The picture floats, so the About me text wraps round it. The card is an
+   ordinary block, and blocks ignore floats, so its background runs behind the
+   picture while its lines of text make room. */
+@media (min-width: 37.5rem) and (max-width: 62.49rem) {
+  .hero-inner {
+    position: relative;
+    display: flow-root; /* the wrapper grows to contain the float */
+  }
+
+  .portrait {
+    position: static; /* so the name is placed against the wrapper */
+    float: left;
+    width: 45%;
+    margin: 0 1.75rem 1rem 0;
+  }
+
+  .portrait h1 {
+    left: auto;
+    right: 0;
+    top: 1.25rem;
+    bottom: auto;
+    z-index: 1;
+    font-size: 3.75rem;
+  }
+
+  .about {
+    margin: 7rem 0 0 2.5rem;
+    padding: 4.5rem 2rem 1.75rem;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+  }
+
+  .about .social {
+    justify-content: flex-end;
+  }
+}
